@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Restraurants</title>
+
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<header>
+    <nav>
+        <img class="logo" src="image/logo.jpeg" alt="RS logo">
+         <h1>RealSearch Restaurant</h1>
+        <img class="logo" src="image/logo.jpeg" alt="RS logo">
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="restaurant.html">Restaurants</a> <a href="reservation.html">Reservation</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </nav>
+</header>
+
+<section class="page">
+
+<h1>Find Your Vibe</h1>
+
+<div class="card-container">
+
+<div class="card">
+    <img src="image/pet.jpeg" alt="Pet Friendly">
+    <h3>Pet Friendly</h3>
+    <button onclick="openModal('pet-modal')">Know More</button>
+</div>
+
+<div id="pet-modal" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="closeModal('pet-modal')">&times;</span>
+        <h2>Pet Friendly Spots</h2>
+        <hr>
+        <p><strong>The Little Door</strong><br>Ground Floor, Shri Siddhiviinayak Plaza, Andheri West, Mumbai<br><strong>Timings:</strong> Mon-Sat: 5pm to 1.30am & Sun: 12pm to 1.30am</p>
+        <p><strong>Out of the Blue</strong><br>14, Union Park Rd Number 4, Khar, Mumbai<br><strong>Timings:</strong>7am to 1pm</p>
+        <p><strong>Once Upon A Dine Cafe</strong><br>Ground Floor, Telephone Exchange, Khar, Mumbai<br><strong>Timing:</strong>Mon: 12pm to 12am & Fri-Sun: 12pm to 1am</p>
+        <button class="book-btn" onclick="window.location.href='reservation.html'">Reserve a Table</button>
+    </div>
+</div>
+
+
+<div class="card">
+    <img src="image/family.jpeg" alt="Family-friendly">
+    <h3>Family-friendly</h3>
+    <button onclick="openModal('family-modal')">Know More</button>
+</div>
+
+<div id="family-modal" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="closeModal('family-modal')">&times;</span>
+        <h2>Family Friendly Spots</h2>
+        <hr>
+        <p><strong>Lake View Cafe</strong><br>The Westin Mumbai Powai Lake, Plot No 2 & 3B, Saki Vihar Rd, near Chinmayanand Ashram, Powai, Mumbai, Maharashtra 400087<br><strong>Timings:</strong>6.30am to 11pm</p>
+        <p><strong>The Bombay Canteen</strong><br>Unit-1, Process House, S.B. Road, Kamala Mills, Near Radio Mirchi Office Lower, Parel, Mumbai, Maharashtra 400013<br><strong>Timings:</strong>Mon : open 24 hrs & Tue-Sun: 12pm to 1am</p>
+        <p><strong>Seven Kitchens</strong><br>Level 9M, The St. Regis, 462, Senapati Bapat Marg, Lower Parel, Mumbai, Maharashtra 400013<br><strong>Timing:</strong>Mon-Sat : 6.30am to 11.30pm & Sun : 12.30pm to 11.30pm</p>
+        <button class="book-btn" onclick="window.location.href='reservation.html'">Reserve a Table</button>
+    </div>
+</div>
+
+<div class="card">
+    <img src="image/buffet.jpeg" alt="Buffet">
+    <h3>Buffet Restraurants</h3>
+    <button onclick="openModal('buffet-modal')">Know More</button>
+</div>
+
+<div id="buffet-modal" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="closeModal('buffet-modal')">&times;</span>
+        <h2>Buffet Restaurants</h2>
+        <hr>
+        <p><strong>Saptami</strong><br>Lobby level, Holiday Inn, Sakinaka, Andheri East, Mumbai<br><strong>Timings:</strong>12pm to 11.30pm</p>
+        <p><strong>Fleur Restaurant-The Fern Hotel</strong><br>4/277, IB Patel Rd, Behind H.P Petrol, Jay Prakash Nagar, Goregaon East, Mumbai, Maharashtra 400063<br><strong>Timings:</strong>7am to 11pm</p>
+        <p><strong>The Earth Plate</strong><br> Hotel Sahara Star, Western Express Hwy, Service Rd, opposite Terminal 1, Vile Parle East, Vile Parle, Mumbai, Maharashtra 400099<br><strong>Timing:</strong>7am to 11pm</p>
+        <button class="book-btn" onclick="window.location.href='reservation.html'">Reserve a Table</button>
+    </div>
+</div>
+
+<div class="card">
+    <img src="image/cafe.jpeg" alt="Cafes">
+    <h3>Cafes</h3>
+    <button onclick="openModal('cafe-modal')">Know More</button>
+</div>
+
+<div id="cafe-modal" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="closeModal('cafe-modal')">&times;</span>
+        <h2>Cafes</h2>
+        <hr>
+        <p><strong>Mokai Cafe</strong><br>Chapel Rd, St Sebastian Colony, Ranwar, Bandra West, Mumbai, Maharashtra 400050<br><strong>Timings:</strong>8am to 11:30pm</p>
+        <p><strong>The Game Ranch</strong><br>A Wing, Malad, Rajan Pada, Mindspace, Malad West, Mumbai, Maharashtra 400064<br><strong>Timings:</strong>11am to 1:30am</p>
+        <p><strong>Pop Tate's</strong><br>UNIT NO. 2, B-WING, GROUND AND FIRST FLOOR, THE HIVE, CTS NO. 837 TO 840, Kandivali, Samata Nagar, Ward-R/S, Kandivali East, Greater Mumbai, Mumbai, Maharashtra 400101<br><strong>Timing:</strong>11:30am to 1am</p>
+        <button class="book-btn" onclick="window.location.href='reservation.html'">Reserve a Table</button>
+    </div>
+</div>
+
+<div class="card">
+    <img src="image/budget.jpeg" alt="Budget-Friendly">
+    <h3>Budget-Friendly</h3>
+    <button onclick="openModal('budget-modal')">Know More</button>
+</div>
+
+<div id="budget-modal" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="closeModal('budget-modal')">&times;</span>
+        <h2>Budget-Friendly</h2>
+        <hr>
+        <p><strong>Gaonthan-The Family Restaurant</strong><br>Kandivali Hwy Overpass, near Dominos pizza, Kandivali, Nabard Nagar, Thakur Complex, Kandivali East, Mumbai, Maharashtra 400101<br><strong>Timings:</strong>11:30am to 1am</p>
+        <p><strong>Forrest-Rooftop Kitchen</strong><br>Top Floor, Noorshah Commercial, Mira Bhayandar Rd, above bessein Catholic bank, Kashimira, Mira Bhayandar, Maharashtra 401107<br><strong>Timings:</strong>7am to 11pm</p>
+        <p><strong>Earthen kitchen champaran meat</strong><br>Jivlapada road, opposite gundecha trillion, Kandivali, Dattani Park, Thakur Village, Kandivali East, Mumbai, Maharashtra 400101<br><strong>Timing:</strong>11:30am to 11:30pm</p>
+        <button class="book-btn" onclick="window.location.href='reservation.html'">Reserve a Table</button>
+    </div>
+</div>
+
+
+</div>
+
+<footer>
+
+<div class="footer-container">
+
+<div class="footer-col">
+
+<h3 class="footer-logo-text">RS Restro</h3>
+
+<p>
+Find restraurant's that match your vibe and taste within MUMBAI
+</p>
+
+<div class="social-icons">
+
+<a href="https://www.instagram.com/levelupofficial.in/"><i class="fab fa-instagram"></i></a>
+<a href="https://www.linkedin.com/company/levelupevents"><i class="fab fa-linkedin"></i></a>
+<a href="https://discord.com/invite/5WjkenMeHC"><i class="fab fa-discord"></i></a>
+<a href="https://youtube.com/@levelupofficial-in?si=9eGdfHSz66hm5krV"><i class="fab fa-youtube"></i></a>
+
+</div>
+
+</div>
+
+<div class="footer-col">
+
+<h4>Quick Links</h4>
+
+<a href="index.html">Home</a>
+<a href="restaurant.html">Restraurants</a>
+<a href="reservation.html">Reservation</a>
+<a href="contact.html">Contact</a>
+
+</div>
+
+
+<div class="footer-col">
+
+<h4>Contact</h4>
+
+<p>Email: rsrestro@gmail.com</p>
+<p>Mumbai</p>
+
+</div>
+
+</div>
+
+<div class="footer-bottom">
+
+<p>© 2026 RS Restro | Vibe • Taste • Enjoy</p>
+
+</div>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
